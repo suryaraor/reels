@@ -1,0 +1,6 @@
+{
+ "bucket": "roadtrip-audio",
+ "prefix": "reels/",
+ "host": "https://audio.suryarao.in/",
+ "folders": ["deep-generative-models"]
+}

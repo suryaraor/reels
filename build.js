@@ -26,6 +26,12 @@ const wantPosters = !process.argv.includes('--no-posters');
 const hasFfmpeg = wantPosters && spawnSync('ffmpeg', ['-version']).status === 0;
 const collator = new Intl.Collator(undefined, { numeric: true, sensitivity: 'base' });
 const urlPath = (...parts) => parts.map(encodeURIComponent).join('/');
+// Folders listed in r2.json are served from Cloudflare R2 (tools/r2.py); data/r2-uploaded.json lists what's there
+const readJson = (f) => (fs.existsSync(f) ? JSON.parse(fs.readFileSync(f, 'utf8')) : null);
+const R2 = readJson(path.join(__dirname, 'r2.json')) || { folders: [] };
+const R2_DONE = readJson(path.join(__dirname, 'data', 'r2-uploaded.json')) || {};
+const r2Url = (folder, file) => (R2_DONE[`${folder}/${file}`] ? R2.host + R2.prefix + urlPath(folder, file) : null);
+const abs = (u) => (/^https?:/.test(u) ? u : SITE + u);
 
 // ---------- File name -> title, description, hashtags ----------
 // "07-project-gazematch.mp4"                      -> title "Gazematch", tags #project #gazematch
@@ -119,10 +125,14 @@ const folders = fs.readdirSync(DATA, { withFileTypes: true })
     .map((d) => d.name)
     .sort(collator.compare)
     .map((name) => {
-        const files = fs.readdirSync(path.join(DATA, name)).filter((f) => EXT.test(f)).sort(collator.compare);
+        const local = fs.readdirSync(path.join(DATA, name)).filter((f) => EXT.test(f));
+        // R2 videos are listed even when this computer doesn't have the file
+        const inR2 = Object.keys(R2_DONE).filter((k) => k.startsWith(name + '/')).map((k) => k.slice(name.length + 1));
+        const files = [...new Set([...local, ...inR2])].sort(collator.compare);
         const videos = describe(name, files).map((v) => {
-            const src = path.join(DATA, name, v.file);
-            const out = { ...v, src: urlPath('data', name, v.file) };
+            const remote = r2Url(name, v.file);
+            const src = local.includes(v.file) ? path.join(DATA, name, v.file) : remote; // ffmpeg reads either
+            const out = { ...v, src: remote || urlPath('data', name, v.file) };
             if (poster(src, path.join(POSTERS, name, `${v.stem}.jpg`))) out.poster = urlPath('posters', name, `${v.stem}.jpg`);
             if (ogImage(src, path.join(POSTERS, name, `${v.stem}.og.jpg`))) out.ogImage = urlPath('posters', name, `${v.stem}.og.jpg`);
             out.share = `r/${urlPath(name, v.stem)}/`;
@@ -133,7 +143,7 @@ const folders = fs.readdirSync(DATA, { withFileTypes: true })
                 title: `${v.title} · ${name}`,
                 description: `${v.description} ${hashtags}`.trim(),
                 image: out.ogImage ? SITE + out.ogImage : '',
-                video: { url: SITE + out.src, type: MIME[path.extname(v.file).slice(1).toLowerCase()] || 'video/mp4', ...(size || {}) },
+                video: { url: abs(out.src), type: MIME[path.extname(v.file).slice(1).toLowerCase()] || 'video/mp4', ...(size || {}) },
                 url: SITE + out.share,
                 target: `../../../#/${urlPath(name, v.stem)}`
             }));

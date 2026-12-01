@@ -1,0 +1,9 @@
+{
+ "deep-generative-models/01-probabilistic-modeling.mp4": "3cc817a2d013d90560d665b9d0ca43a0",
+ "deep-generative-models/02-energy-based-models.mp4": "24985bbef0931791a9e617007c8f2480",
+ "deep-generative-models/03-generative-adversarial-networks.mp4": "4b27a1c39b917d8cb30da5e994525c41",
+ "deep-generative-models/04-flow-based-models.mp4": "1e3114ee198f30ed7a717575142d198c",
+ "deep-generative-models/05-autoencoder-models.mp4": "f069ea6a4c2d29662fcb27c23ad16629",
+ "deep-generative-models/06-diffusion-models.mp4": "3b26e96fb5680241cf173e039cf7c3ba",
+ "deep-generative-models/07-autoregressive-language-models.mp4": "9f46f4ea45e0fbc356300c6149e1e768"
+}

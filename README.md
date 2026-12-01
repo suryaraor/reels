@@ -6,6 +6,18 @@ Instagram-style reels for every folder under `data/`. Each folder gets its own l
 1. Put videos in a folder under `data/`, e.g. `data/my-trip/01-beach-sunset.mp4` (mp4/webm/m4v/mov).
 2. Run `node build.js`. It writes `videos.json` (folders, videos, titles, hashtags), the share pages in `r/`, and, if ffmpeg is installed, poster and preview images in `posters/`. Run it again whenever videos change, then commit and push.
 
+### Videos in Cloudflare R2 (same setup as roadtrip-liveroad)
+GitHub Pages limits a site to about 1 GB, so a folder's videos can live in R2 instead of git.
+- **Where they go:** the folders listed in `r2.json`. Each video is stored as `<prefix><folder>/<file>` in the bucket and played from `<host><prefix><folder>/<file>`.
+- **The bucket:** `roadtrip-audio`, under the `reels/` prefix, served at https://audio.suryarao.in/.
+- **Upload:** `python tools/r2.py sync` uploads new or changed videos. It needs `npm install -g wrangler` and `wrangler login`. Add `--dry` to preview first. `python tools/r2.py delete <folder>/<file>` removes one video.
+- **What's in git:** those folders' MP4s are git-ignored. `data/r2-uploaded.json` is committed; it records the MD5 of every uploaded video.
+- **How the site uses it:** `build.js` points those videos at R2, and still lists them on a computer that doesn't have the files.
+- **To move another folder to R2:**
+  1. Add it to `r2.json` and `.gitignore`.
+  2. Run `python tools/r2.py sync`, then `node build.js`.
+  3. Run `git rm --cached` on its MP4s.
+
 ### How file names become titles, descriptions and hashtags
 | File name | Title | Description | Hashtags |
 |---|---|---|---|
