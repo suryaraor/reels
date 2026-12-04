@@ -2,5 +2,8 @@
  "bucket": "roadtrip-audio",
  "prefix": "reels/",
  "host": "https://audio.suryarao.in/",
- "folders": ["deep-generative-models"]
+ "folders": [
+  "deep-generative-models",
+  "gds-jewellers"
+ ]
 }

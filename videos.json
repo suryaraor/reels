@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-01T05:28:30.539Z",
+ "generated": "2026-12-04T04:04:15.640Z",
  "site": "https://suryarao.in/reels/",
  "folders": [
   {
@@ -107,6 +107,127 @@
      "poster": "posters/deep-generative-models/07-autoregressive-language-models.jpg",
      "ogImage": "posters/deep-generative-models/07-autoregressive-language-models.og.jpg",
      "share": "r/deep-generative-models/07-autoregressive-language-models/"
+    }
+   ]
+  },
+  {
+   "name": "gds-jewellers",
+   "share": "r/gds-jewellers/",
+   "videos": [
+    {
+     "file": "01-guttapusalu-haram--Lakshmi pendant with cascading pearl guttapusalu.mp4",
+     "stem": "01-guttapusalu-haram--Lakshmi pendant with cascading pearl guttapusalu",
+     "title": "Guttapusalu Haram",
+     "description": "Lakshmi pendant with cascading pearl guttapusalu",
+     "tags": [
+      "guttapusalu",
+      "haram"
+     ],
+     "src": "https://audio.suryarao.in/reels/gds-jewellers/01-guttapusalu-haram--Lakshmi%20pendant%20with%20cascading%20pearl%20guttapusalu.mp4",
+     "poster": "posters/gds-jewellers/01-guttapusalu-haram--Lakshmi%20pendant%20with%20cascading%20pearl%20guttapusalu.jpg",
+     "ogImage": "posters/gds-jewellers/01-guttapusalu-haram--Lakshmi%20pendant%20with%20cascading%20pearl%20guttapusalu.og.jpg",
+     "share": "r/gds-jewellers/01-guttapusalu-haram--Lakshmi%20pendant%20with%20cascading%20pearl%20guttapusalu/"
+    },
+    {
+     "file": "02-lakshmi-kempu-necklace--Goddess Lakshmi framed by rows of kempu and green drops.mp4",
+     "stem": "02-lakshmi-kempu-necklace--Goddess Lakshmi framed by rows of kempu and green drops",
+     "title": "Lakshmi Kempu Necklace",
+     "description": "Goddess Lakshmi framed by rows of kempu and green drops",
+     "tags": [
+      "lakshmi",
+      "kempu",
+      "necklace"
+     ],
+     "src": "https://audio.suryarao.in/reels/gds-jewellers/02-lakshmi-kempu-necklace--Goddess%20Lakshmi%20framed%20by%20rows%20of%20kempu%20and%20green%20drops.mp4",
+     "poster": "posters/gds-jewellers/02-lakshmi-kempu-necklace--Goddess%20Lakshmi%20framed%20by%20rows%20of%20kempu%20and%20green%20drops.jpg",
+     "ogImage": "posters/gds-jewellers/02-lakshmi-kempu-necklace--Goddess%20Lakshmi%20framed%20by%20rows%20of%20kempu%20and%20green%20drops.og.jpg",
+     "share": "r/gds-jewellers/02-lakshmi-kempu-necklace--Goddess%20Lakshmi%20framed%20by%20rows%20of%20kempu%20and%20green%20drops/"
+    },
+    {
+     "file": "03-kempu-choker--Kempu choker with a crescent chandbali pendant and pearl edge.mp4",
+     "stem": "03-kempu-choker--Kempu choker with a crescent chandbali pendant and pearl edge",
+     "title": "Kempu Choker",
+     "description": "Kempu choker with a crescent chandbali pendant and pearl edge",
+     "tags": [
+      "kempu",
+      "choker"
+     ],
+     "src": "https://audio.suryarao.in/reels/gds-jewellers/03-kempu-choker--Kempu%20choker%20with%20a%20crescent%20chandbali%20pendant%20and%20pearl%20edge.mp4",
+     "poster": "posters/gds-jewellers/03-kempu-choker--Kempu%20choker%20with%20a%20crescent%20chandbali%20pendant%20and%20pearl%20edge.jpg",
+     "ogImage": "posters/gds-jewellers/03-kempu-choker--Kempu%20choker%20with%20a%20crescent%20chandbali%20pendant%20and%20pearl%20edge.og.jpg",
+     "share": "r/gds-jewellers/03-kempu-choker--Kempu%20choker%20with%20a%20crescent%20chandbali%20pendant%20and%20pearl%20edge/"
+    },
+    {
+     "file": "04-kasu-haram--Layered Lakshmi kasu haram with a temple pendant.mp4",
+     "stem": "04-kasu-haram--Layered Lakshmi kasu haram with a temple pendant",
+     "title": "Kasu Haram",
+     "description": "Layered Lakshmi kasu haram with a temple pendant",
+     "tags": [
+      "kasu",
+      "haram"
+     ],
+     "src": "https://audio.suryarao.in/reels/gds-jewellers/04-kasu-haram--Layered%20Lakshmi%20kasu%20haram%20with%20a%20temple%20pendant.mp4",
+     "poster": "posters/gds-jewellers/04-kasu-haram--Layered%20Lakshmi%20kasu%20haram%20with%20a%20temple%20pendant.jpg",
+     "ogImage": "posters/gds-jewellers/04-kasu-haram--Layered%20Lakshmi%20kasu%20haram%20with%20a%20temple%20pendant.og.jpg",
+     "share": "r/gds-jewellers/04-kasu-haram--Layered%20Lakshmi%20kasu%20haram%20with%20a%20temple%20pendant/"
+    },
+    {
+     "file": "05-nakshi-temple-necklace--Intricate nakshi work with a statement peacock pendant.mp4",
+     "stem": "05-nakshi-temple-necklace--Intricate nakshi work with a statement peacock pendant",
+     "title": "Nakshi Temple Necklace",
+     "description": "Intricate nakshi work with a statement peacock pendant",
+     "tags": [
+      "nakshi",
+      "temple",
+      "necklace"
+     ],
+     "src": "https://audio.suryarao.in/reels/gds-jewellers/05-nakshi-temple-necklace--Intricate%20nakshi%20work%20with%20a%20statement%20peacock%20pendant.mp4",
+     "poster": "posters/gds-jewellers/05-nakshi-temple-necklace--Intricate%20nakshi%20work%20with%20a%20statement%20peacock%20pendant.jpg",
+     "ogImage": "posters/gds-jewellers/05-nakshi-temple-necklace--Intricate%20nakshi%20work%20with%20a%20statement%20peacock%20pendant.og.jpg",
+     "share": "r/gds-jewellers/05-nakshi-temple-necklace--Intricate%20nakshi%20work%20with%20a%20statement%20peacock%20pendant/"
+    },
+    {
+     "file": "06-temple-long-haram--Long temple haram with a kempu pendant.mp4",
+     "stem": "06-temple-long-haram--Long temple haram with a kempu pendant",
+     "title": "Temple Long Haram",
+     "description": "Long temple haram with a kempu pendant",
+     "tags": [
+      "temple",
+      "long",
+      "haram"
+     ],
+     "src": "https://audio.suryarao.in/reels/gds-jewellers/06-temple-long-haram--Long%20temple%20haram%20with%20a%20kempu%20pendant.mp4",
+     "poster": "posters/gds-jewellers/06-temple-long-haram--Long%20temple%20haram%20with%20a%20kempu%20pendant.jpg",
+     "ogImage": "posters/gds-jewellers/06-temple-long-haram--Long%20temple%20haram%20with%20a%20kempu%20pendant.og.jpg",
+     "share": "r/gds-jewellers/06-temple-long-haram--Long%20temple%20haram%20with%20a%20kempu%20pendant/"
+    },
+    {
+     "file": "07-kasu-mala--Lakshmi coin mala with kempu accents.mp4",
+     "stem": "07-kasu-mala--Lakshmi coin mala with kempu accents",
+     "title": "Kasu Mala",
+     "description": "Lakshmi coin mala with kempu accents",
+     "tags": [
+      "kasu",
+      "mala"
+     ],
+     "src": "https://audio.suryarao.in/reels/gds-jewellers/07-kasu-mala--Lakshmi%20coin%20mala%20with%20kempu%20accents.mp4",
+     "poster": "posters/gds-jewellers/07-kasu-mala--Lakshmi%20coin%20mala%20with%20kempu%20accents.jpg",
+     "ogImage": "posters/gds-jewellers/07-kasu-mala--Lakshmi%20coin%20mala%20with%20kempu%20accents.og.jpg",
+     "share": "r/gds-jewellers/07-kasu-mala--Lakshmi%20coin%20mala%20with%20kempu%20accents/"
+    },
+    {
+     "file": "08-kasu-necklace--Lakshmi coin necklace with a chandbali and green drops.mp4",
+     "stem": "08-kasu-necklace--Lakshmi coin necklace with a chandbali and green drops",
+     "title": "Kasu Necklace",
+     "description": "Lakshmi coin necklace with a chandbali and green drops",
+     "tags": [
+      "kasu",
+      "necklace"
+     ],
+     "src": "https://audio.suryarao.in/reels/gds-jewellers/08-kasu-necklace--Lakshmi%20coin%20necklace%20with%20a%20chandbali%20and%20green%20drops.mp4",
+     "poster": "posters/gds-jewellers/08-kasu-necklace--Lakshmi%20coin%20necklace%20with%20a%20chandbali%20and%20green%20drops.jpg",
+     "ogImage": "posters/gds-jewellers/08-kasu-necklace--Lakshmi%20coin%20necklace%20with%20a%20chandbali%20and%20green%20drops.og.jpg",
+     "share": "r/gds-jewellers/08-kasu-necklace--Lakshmi%20coin%20necklace%20with%20a%20chandbali%20and%20green%20drops/"
     }
    ]
   },
